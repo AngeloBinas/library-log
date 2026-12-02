@@ -2,7 +2,7 @@
 
 A Laravel web app a school librarian can use to manage books and record borrowing and returning.
 
-Group members: Angelo C. Biñas 
+Group members: Angelo C. Biñas <br>
 Agustin Cordova
 
 ## Features
