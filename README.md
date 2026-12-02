@@ -2,8 +2,9 @@
 
 A Laravel web app a school librarian can use to manage books and record borrowing and returning.
 
-Group members: Angelo C. Biñas <br>
-               Agustin Cordova
+Group members:<br> 
+Angelo C. Biñas <br> 
+Agustin Cordova
 
 ## Features
 - Books CRUD, with a detail page showing each book's borrowing history
